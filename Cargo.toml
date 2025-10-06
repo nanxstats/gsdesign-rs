@@ -2,5 +2,14 @@
 name = "gsdesign"
 version = "0.1.0"
 edition = "2024"
+description = "Group sequential design"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/nanxstats/gsdesign-rust"
+documentation = "https://docs.rs/gsdesign"
+keywords = ["statistics", "group-sequential-design", "clinical-trials"]
+categories = ["science", "mathematics"]
+rust-version = "1.85"
+authors = ["Nan Xiao <me@nanx.me>"]
 
 [dependencies]
