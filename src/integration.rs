@@ -131,7 +131,7 @@ impl DensityGrid {
     }
 }
 
-const SQRT_2PI: f64 = 2.506_628_274_631_000_241_612_f64;
+const SQRT_2PI: f64 = 2.506_628_274_631_000_453_559_f64;
 fn normal_pdf(x: f64) -> f64 {
     (-0.5 * x * x).exp() / SQRT_2PI
 }
