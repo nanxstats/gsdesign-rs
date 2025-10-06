@@ -1,14 +1,10 @@
-pub fn add(left: u64, right: u64) -> u64 {
-    left + right
-}
+#![warn(missing_docs)]
 
-#[cfg(test)]
-mod tests {
-    use super::*;
+//! Group sequential design
+//!
+//! This crate ports the canonical Simpson grid construction and density update
+//! algorithms from the original R gsDesign implementations to Rust.
 
-    #[test]
-    fn it_works() {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
-    }
-}
+mod integration;
+
+pub use integration::{DensityGrid, IntegrationError, IntegrationGrid, gridpts, h1, hupdate};
