@@ -1,6 +1,12 @@
 # Changelog
 
-## gsdesign-rust 0.1.0
+## gsdesign-rs 0.1.1
+
+### Maintenance
+
+- Updated GitHub repository name to `gsdesign-rs` (#8).
+
+## gsdesign-rs 0.1.0
 
 ### New features
 
