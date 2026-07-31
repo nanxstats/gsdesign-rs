@@ -1,15 +1,15 @@
 [package]
 name = "gsdesign"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
+rust-version = "1.85"
 description = "Group sequential design"
 license = "MIT"
 readme = "README.md"
-repository = "https://github.com/nanxstats/gsdesign-rust"
+repository = "https://github.com/nanxstats/gsdesign-rs"
 documentation = "https://docs.rs/gsdesign"
 keywords = ["statistics", "adaptive-design", "clinical-trials"]
 categories = ["science", "mathematics"]
-rust-version = "1.85"
 authors = ["Nan Xiao <me@nanx.me>"]
 
 [dependencies]
